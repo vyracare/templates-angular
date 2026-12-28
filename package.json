@@ -28,14 +28,14 @@
   "private": true,
   "dependencies": {
     "@angular-architects/module-federation": "22.0.0",
-    "@angular/common": "22.3.0",
-    "@angular/compiler": "22.3.0",
-    "@angular/core": "22.3.0",
-    "@angular/forms": "22.3.0",
-    "@angular/platform-browser": "22.3.0",
-    "@angular/platform-server": "22.3.0",
-    "@angular/router": "22.3.0",
-    "@angular/ssr": "22.3.0",
+    "@angular/common": "22.3.4",
+    "@angular/compiler": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/forms": "22.3.4",
+    "@angular/platform-browser": "22.3.4",
+    "@angular/platform-server": "22.3.4",
+    "@angular/router": "22.3.4",
+    "@angular/ssr": "22.3.2",
     "@vyracare/design-system": "^2.0.1",
     "bootstrap-icons": "^1.11.3",
     "express": "^5.1.0",
@@ -44,12 +44,12 @@
   },
   "devDependencies": {
     "@angular-builders/custom-webpack": "^22.0.0",
-    "@angular-devkit/build-angular": "22.3.0",
-    "@angular-devkit/core": "22.3.0",
-    "@angular/build": "22.3.0",
-    "@angular/cli": "22.3.0",
-    "@angular/compiler-cli": "22.3.0",
-    "@schematics/angular": "22.3.0",
+    "@angular-devkit/build-angular": "22.3.2",
+    "@angular-devkit/core": "22.3.2",
+    "@angular/build": "22.3.2",
+    "@angular/cli": "22.3.2",
+    "@angular/compiler-cli": "22.3.4",
+    "@schematics/angular": "22.3.2",
     "@types/express": "^5.0.1",
     "@types/jest": "30.0.0",
     "@types/node": "^24.19.4",
@@ -58,5 +58,13 @@
     "jest-preset-angular": "17.0.3",
     "ts-jest": "29.4.15",
     "typescript": "6.0.3"
+  },
+  "overrides": {
+    "glob": "14.0.9",
+    "minimatch": "11.0.20",
+    "@angular-devkit/build-angular": {
+      "http-proxy-middleware": "4.2.2",
+      "terser": "5.51.3"
+    }
   }
 }
